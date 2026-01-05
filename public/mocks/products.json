@@ -1,0 +1,37 @@
+{
+  "status": "success",
+  "data": [
+    {
+      "id": "p1",
+      "name": "iPhone Air",
+      "variant": "256GB",
+      "price": 39900,
+      "originalPrice": 42900,
+      "imageUrl": "https://store.storeimages.cdn-apple.com/8756/as-images.apple.com/is/iphone-16-pro-natural-titanium-select?wid=470&hei=556&fmt=png-alpha&.v=1724447039563"
+    },
+    {
+      "id": "p2",
+      "name": "Huawei P50 Pro",
+      "variant": "256GB",
+      "price": 17988,
+      "originalPrice": 33900,
+      "imageUrl": "https://consumer.huawei.com/content/dam/huawei-cbg-site/common/mkt/pdp/phones/p50-pro/list/gold.png"
+    },
+    {
+      "id": "p3",
+      "name": "ASUS ROG PHONE 8 PRO",
+      "variant": "512GB",
+      "price": 17388,
+      "originalPrice": 25900,
+      "imageUrl": "https://dlcdnwebimgs.asus.com/gain/3b679768-4663-4558-b644-8390829870c2/"
+    },
+    {
+      "id": "p4",
+      "name": "Huawei P50 Pro",
+      "variant": "Black 256GB",
+      "price": 17988,
+      "originalPrice": 33900,
+      "imageUrl": "https://consumer.huawei.com/content/dam/huawei-cbg-site/common/mkt/pdp/phones/p50-pro/list/black.png"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "status": "success",
+  "data": {
+    "refId": "7034563564",
+    "product": {
+      "id": "iphone-air-1",
+      "name": "iPhone Air",
+      "variant": "Cloud White 256 GB",
+      "price": 39900,
+      "imageUrl": "https://store.storeimages.cdn-apple.com/8756/as-images.apple.com/is/iphone-16-pro-natural-titanium-select?wid=470&hei=556&fmt=png-alpha&.v=1724447039563"
+    },
+    "priceBreakdown": {
+      "devicePrice": 39900,
+      "discounts": [
+        {
+          "label": "ส่วนลดค่าเครื่อง",
+          "subLabel": "แพ็กเกจ 5G Hot Deal 2,999 บาท",
+          "value": -6700,
+          "isDiscount": true
+        },
+        {
+          "label": "ส่วนลด AIS Points 100 คะแนน",
+          "value": -50,
+          "isDiscount": true
+        }
+      ],
+      "addons": [
+        { "label": "AIS Care+ รายปี", "value": 3619 },
+        { "label": "CASETiFY ใส", "value": 1890 },
+        { "label": "ส่วนลด CASETiFY ใส", "value": -1890, "isDiscount": true },
+        { "label": "Adapter USB C", "value": 1199 },
+        { "label": "ส่วนลด Adapter USB C", "value": -400, "isDiscount": true }
+      ],
+      "serviceFee": 1605
+    },
+    "totalDue": 39173,
+    "vatIncluded": true,
+    "totalSaved": -9040,
+    "tradeInOffer": {
+      "maxVal": 10500,
+      "title": "นำ iPhone 16 Pro Max เครื่องเก่า",
+      "description": "มาแลกส่วนลดเพิ่มได้อีก สูงสุด"
+    }
+  }
+}

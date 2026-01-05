@@ -1,0 +1,5 @@
+{
+  "name": "AIS Style Checkout",
+  "description": "A responsive checkout summary page mimicking the provided AIS mobile and desktop designs, structured for AEM integration with atomic design principles.",
+  "requestFramePermissions": []
+}
